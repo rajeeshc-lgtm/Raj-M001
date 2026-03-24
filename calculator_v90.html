@@ -8,20 +8,20 @@
     @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
 
     :root {
-      --bg:        #0a0e1a;
-      --panel:     #111827;
-      --border:    #1e2d45;
-      --accent1:   #00d4ff;
-      --accent2:   #7c3aed;
-      --accent3:   #f59e0b;
-      --danger:    #ef4444;
-      --green:     #10b981;
-      --text:      #e2e8f0;
-      --muted:     #64748b;
-      --btn-base:  #1a2540;
-      --btn-hover: #243050;
-      --glow1:     0 0 8px #00d4ff88, 0 0 20px #00d4ff33;
-      --glow2:     0 0 8px #7c3aed88, 0 0 20px #7c3aed33;
+      --bg:        #0a0a0a;
+      --panel:     #1a1a1a;
+      --border:    #3a3a3a;
+      --accent1:   #c0c0c0;
+      --accent2:   #a8a8a8;
+      --accent3:   #e8e8e8;
+      --danger:    #cc3333;
+      --green:     #888888;
+      --text:      #f0f0f0;
+      --muted:     #707070;
+      --btn-base:  #222222;
+      --btn-hover: #2e2e2e;
+      --glow1:     0 0 8px #c0c0c088, 0 0 20px #c0c0c033;
+      --glow2:     0 0 8px #a8a8a888, 0 0 20px #a8a8a833;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -41,8 +41,8 @@
       content: '';
       position: fixed; inset: 0;
       background-image:
-        linear-gradient(rgba(0,212,255,.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0,212,255,.04) 1px, transparent 1px);
+        linear-gradient(rgba(192,192,192,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(192,192,192,.04) 1px, transparent 1px);
       background-size: 40px 40px;
       animation: gridMove 20s linear infinite;
       pointer-events: none;
@@ -76,9 +76,9 @@
       border-radius: 20px;
       padding: 20px;
       box-shadow:
-        0 0 0 1px #00d4ff18,
+        0 0 0 1px #c0c0c018,
         0 20px 60px #00000099,
-        inset 0 1px 0 #ffffff08;
+        inset 0 1px 0 #ffffff12;
     }
 
     /* ── DISPLAY ── */
@@ -95,8 +95,8 @@
       content: '';
       position: absolute; top: 0; left: 0; right: 0;
       height: 1px;
-      background: linear-gradient(90deg, transparent, var(--accent1), transparent);
-      opacity: .5;
+      background: linear-gradient(90deg, transparent, #c0c0c0, transparent);
+      opacity: .6;
     }
     .disp-top {
       display: flex;
@@ -107,11 +107,11 @@
     .mode-tag {
       font-size: 9px;
       letter-spacing: 2px;
-      color: var(--accent1);
-      background: #00d4ff18;
+      color: #e0e0e0;
+      background: #c0c0c018;
       padding: 2px 6px;
       border-radius: 4px;
-      border: 1px solid #00d4ff33;
+      border: 1px solid #c0c0c033;
     }
     .mem-tag {
       font-size: 9px;
@@ -228,13 +228,13 @@
     .btn:active::after { opacity: 1; transition: opacity 0s; }
 
     /* colour variants */
-    .btn.sci   { color: #93c5fd; font-size: 11px; }
+    .btn.sci   { color: #b0b8c8; font-size: 11px; }
     .btn.mem   { color: var(--accent3); font-size: 11px; }
     .btn.op    { color: var(--accent1); font-size: 16px; font-weight: 700; }
     .btn.eq    {
-      background: linear-gradient(135deg, var(--accent1), #0099bb);
-      border-color: var(--accent1);
-      color: #fff;
+      background: linear-gradient(135deg, #c0c0c0, #787878);
+      border-color: #c0c0c0;
+      color: #111;
       font-size: 20px;
       font-weight: 900;
       box-shadow: var(--glow1);
